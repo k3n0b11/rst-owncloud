@@ -1,0 +1,4 @@
+data/db
+data/owncloud
+logs/owncloud
+logs/mariadb
